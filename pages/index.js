@@ -17,7 +17,7 @@ export default function BirthdayCard() {
         <div className="polaroid">
           <div className="tape"></div>
           <img
-            src="https://i.pinimg.com/736x/ea/5f/2d/ea5f2da555e789300dccbe98bf37378e.jpg"
+            src="https://i.pinimg.com/736x/13/a9/8a/13a98ad0f5f4fa4ea290d8fed93c352b.jpg"
             alt="Aniversário"
             className="avatar"
           />
